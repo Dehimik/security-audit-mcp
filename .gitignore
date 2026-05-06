@@ -1,0 +1,8 @@
+node_modules\nbuild\n.env
+docs/superpowers/*
+node_modules/
+build/
+dist/
+.idea/
+.vscode/
+idea/
