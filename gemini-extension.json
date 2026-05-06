@@ -1,0 +1,6 @@
+{
+  "name": "security-audit-mcp",
+  "description": "MCP server for automated vulnerability search and dependency auditing. Integrates OSV.dev and NVD.",
+  "version": "0.1.0",
+  "contextFileName": "GEMINI.md"
+}
